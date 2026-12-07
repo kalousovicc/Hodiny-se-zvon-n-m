@@ -36,12 +36,12 @@ Maturitní projekt realizující plně funkční školní hodiny s automatickým
 - **Napájecí adaptér 5V USB** | Trvalé napájení ze zásuvky | Běžný 5V adaptér 
 
 ### Co je potřeba dokoupit / zajistit
-| **Baterie CR1220 (3V)** | Záloha RTC čipu při výpadku proudu | Knoflíková baterie do slotu na zadní straně desky |
-| **Pinové lišty (Headery)** | Propojení Pica s deskou hodin | Pouze pokud je Pico nemá připájené z výroby |
-| *Externí bzučák (volitelné)* | Hlasitější zvuková signalizace | Aktivní bzučák 3.3V/5V nebo piezo měnič |
-| *Externí tlačítko (volitelné)* | Pohodlnější ovládání mimo krabičku | Panelový mikrospínač + Dupont vodiče |
-| *Materiál na kryt (volitelné)* | Mechanické uchycení | Filament PETG (3D tisk), překližka nebo plexisklo |
-| *Raspberry Pi Pico W (volitelné)* | Rozšíření o Wi-Fi (NTP + Home Assistant) | Pouze v případě realizace síťových funkcí |
+- **Baterie CR1220 (3V)** | Záloha RTC čipu při výpadku proudu | Knoflíková baterie do slotu na zadní straně desky 
+- **Pinové lišty (Headery)** | Propojení Pica s deskou hodin | Pouze pokud je Pico nemá připájené z výroby |
+- *Externí bzučák (volitelné)* | Hlasitější zvuková signalizace | Aktivní bzučák 3.3V/5V nebo piezo měnič |
+- *Externí tlačítko (volitelné)* | Pohodlnější ovládání mimo krabičku | Panelový mikrospínač + Dupont vodiče |
+- *Materiál na kryt (volitelné)* | Mechanické uchycení | Filament PETG (3D tisk), překližka nebo plexisklo |
+- *Raspberry Pi Pico W (volitelné)* | Rozšíření o Wi-Fi (NTP + Home Assistant) | Pouze v případě realizace síťových funkcí |
 
 ## Struktura repozitáře
 - `/firmware` – zdrojové kódy v jazyce MicroPython (`main.py`, knihovny displeje a RTC)
