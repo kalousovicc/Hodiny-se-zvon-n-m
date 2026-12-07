@@ -31,12 +31,12 @@ Maturitní projekt realizující plně funkční školní hodiny s automatickým
 
 ### Co už je k dispozici
 - **Waveshare Pico-Clock-Green** (obsahuje LED matici, přesný RTC čip DS3231, integrovaný piezo bzučák a 3 boční tlačítka)
-- **Raspberry Pi Pico** (mikrokontrolér)
+- **Raspberry Pi Pico WH** (mikrokontrolér s připojením k Wi-Fi)
 - **Datový Micro-USB kabel** | Programování a úprava `schedule.json` | Musí podporovat přenos dat (ne pouze nabíjení)
 - **Napájecí adaptér 5V USB** | Trvalé napájení ze zásuvky | Běžný 5V adaptér 
 
 ### Co je potřeba dokoupit / zajistit
-- **Baterie CR1220 (3V)** | Záloha RTC čipu při výpadku proudu | Knoflíková baterie do slotu na zadní straně desky 
+- **Baterie CR2032** | Záloha RTC čipu při výpadku proudu | Knoflíková baterie do slotu na zadní straně desky 
 - **Pinové lišty (Headery)** | Propojení Pica s deskou hodin | Pouze pokud je Pico nemá připájené z výroby |
 - *Externí bzučák (volitelné)* | Hlasitější zvuková signalizace | Aktivní bzučák 3.3V/5V nebo piezo měnič |
 - *Externí tlačítko (volitelné)* | Pohodlnější ovládání mimo krabičku | Panelový mikrospínač + Dupont vodiče |
