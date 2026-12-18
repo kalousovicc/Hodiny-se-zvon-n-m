@@ -1,0 +1,32 @@
+{
+  "display": {
+    "blink_colon": true,
+    "auto_brightness": true,
+    "manual_brightness": 4,
+    "show_day_text_interval_sec": 30,
+    "show_day_text_duration_ms": 2000
+  },
+  "wifi": {
+    "enabled": true,
+    "ssid": "NAZEV_VASI_WIFI", /*podle názvu wifi*/
+    "password": "HESLO_K_WIFI", /*podle hesla od wifi*/
+    "hostname": "skolni-hodiny"
+  },
+  "ntp": {
+    "enabled": true,
+    "server": "pool.ntp.org",
+    "sync_interval_min": 360,
+    "dst_eu_cet": true
+  },
+  "mqtt": {
+    "enabled": true,
+    "broker": "192.168.1.10",
+    "port": 1883,
+    "user": "",
+    "password": "",
+    "client_id": "pico_skolni_hodiny",
+    "base_topic": "skolni_hodiny",
+    "discovery_prefix": "homeassistant",
+    "publish_interval_sec": 30
+  }
+}
