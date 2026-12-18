@@ -33,15 +33,13 @@ Maturitní projekt realizující plně funkční školní hodiny s automatickým
 - **Waveshare Pico-Clock-Green** (obsahuje LED matici, přesný RTC čip DS3231, integrovaný piezo bzučák a 3 boční tlačítka)
 - **Raspberry Pi Pico WH** (mikrokontrolér s připojením k Wi-Fi)
 - **Datový Micro-USB kabel** | Programování a úprava `schedule.json` | Musí podporovat přenos dat (ne pouze nabíjení)
-- **Napájecí adaptér 5V USB** | Trvalé napájení ze zásuvky | Běžný 5V adaptér 
+- **Napájecí adaptér 5V USB** | Trvalé napájení ze zásuvky | Běžný 5V adaptér
+- (Vše z toho jsem dotala od učitele)
 
-### Co je potřeba dokoupit / zajistit
-- **Baterie CR2032** | Záloha RTC čipu při výpadku proudu | Knoflíková baterie do slotu na zadní straně desky 
-- **Pinové lišty (Headery)** | Propojení Pica s deskou hodin | Pouze pokud je Pico nemá připájené z výroby |
-- *Externí bzučák (volitelné)* | Hlasitější zvuková signalizace | Aktivní bzučák 3.3V/5V nebo piezo měnič |
-- *Externí tlačítko (volitelné)* | Pohodlnější ovládání mimo krabičku | Panelový mikrospínač + Dupont vodiče |
-- *Materiál na kryt (volitelné)* | Mechanické uchycení | Filament PETG (3D tisk), překližka nebo plexisklo |
-- *Raspberry Pi Pico W (volitelné)* | Rozšíření o Wi-Fi (NTP + Home Assistant) | Pouze v případě realizace síťových funkcí |
+
+
+## Aktuální stav projektu
+hodiny jsou rozebrané a je do nich nahraný kod, který zatím ukazuje čas a den. Hodiny mají tři tlačítka: 1. tlačítko:  tím zapínate a vypínate zvuk (hodiný pípají pokud to tlačítko zmáčknete) a když ho dlouho podržíte zapne se test zvuku. 2. tlačítko: tím se nastavuje čas (od 1 až po 6 nebo si můžete zapnout i auto), 3. tlačítko: ukáže vám konkrétní den. Kod je stále ještě ve vývinu a neni dokonalý, a také budu muset koupit nový kabel, protože ten co mám blbě a furt se mi pico odpojuje i když s tím nehýbu, takže je to namáhavé s tím pracovat, déle budu chtít vyzkoušet zda hodiny opravdu zvoní v daných časech a pokud zvoní jinak na přestávku a jinak na hodinu. Tlačítko (mute) funguje, když večer vypnu zvuk, ráno mě zvubilo zvonění.Zatím jsem to zkoušela jen jednou a po probudení jsem ty hodiny vypla takže jsem neměla jak zjistit zda zvonení na hodinu/přestávku funguje. Do dalších složek jsem vám připojila dočasný kod, kde tam nemam zadaný nazev a heslo k wifi (kvůli bezpečí i když byste naši wifi asi nepoužíval:)) a pár fotel.
 
 ## Struktura repozitáře
 - `/firmware` – zdrojové kódy v jazyce MicroPython (`main.py`, knihovny displeje a RTC)
